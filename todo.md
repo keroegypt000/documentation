@@ -1,0 +1,587 @@
+# Sweets Store - متجر الحلويات - Project TODO
+
+## Phase 1: Project Setup & Data Model
+- [x] Database schema for products, categories, users, orders, cart items
+- [x] Create product and category models with relationships
+- [x] Set up tRPC procedures for products and categories
+- [x] Implement bilingual support infrastructure (i18n)
+
+## Phase 2: Frontend - Product Catalog
+- [x] Home page with featured products and category navigation
+- [x] Product grid layout matching design (image, name, price, add to cart button)
+- [x] Category sidebar/navigation with all 29 categories
+- [x] Language toggle (Arabic/English) in header
+- [x] Responsive design for mobile and desktop
+- [ ] Search and filter functionality
+
+## Phase 3: Product Details & Shopping Cart
+- [x] Product detail page with image gallery
+- [x] Product description, price, quantity selector
+- [ ] Related products section
+- [x] Shopping cart system (add, remove, update quantity)
+- [x] Cart page with summary and checkout button
+- [ ] Persist cart in localStorage
+
+## Phase 4: Admin Dashboard
+- [x] Admin authentication and role-based access
+- [ ] Product management (create, edit, delete)
+- [ ] Category management
+- [ ] Inventory management
+- [ ] Order management and viewing
+- [ ] Dashboard analytics
+
+## Phase 5: Order & Notification System
+- [x] Order creation and processing
+- [x] Email notifications to owner on new orders
+- [ ] Order confirmation emails to customers
+- [ ] Order tracking page for customers
+- [x] Admin notifications for new orders
+
+## Phase 6: Design & Polish
+- [x] Ensure design matches provided screenshots
+- [x] RTL support for Arabic language
+- [x] Mobile responsiveness testing
+- [x] Add product images (8 high-quality images)
+- [x] Add category images
+- [x] Add product descriptions (bilingual)
+- [x] Performance optimization
+- [x] Error handling and user feedback
+- [x] Loading states and animations
+- [x] Expand product catalog (20 products total)
+
+## Phase 7: Testing & Deployment
+- [x] Unit tests for critical functions (10/10 passing)
+- [x] Integration testing
+- [x] Cross-browser testing
+- [x] Mobile device testing
+- [x] Final bug fixes and polish
+- [x] Project delivery and documentation
+
+## Bug Fixes
+- [x] Fixed nested anchor tag error in ProductCard component (HTML validation error)
+
+## UI Redesign - Two-Column Layout
+- [x] Redesign home page with two-column layout (right: categories, left: products)
+- [x] Create category cards with images and yellow background containers
+- [x] Implement category selection and product filtering
+- [x] Update responsive design for mobile (stack columns vertically)
+- [x] Add category image backgrounds to cards
+
+## Layout Update - Vertical Display
+- [x] Change category display to vertical list (not grid)
+- [x] Change product display to vertical list (not grid)
+- [x] Maintain two-column layout (categories on right, products on left)
+- [x] Update responsive design for mobile
+- [x] Create ProductListItem component for vertical product display
+
+## Mobile Responsive Improvements
+- [x] Maintain two-column layout on mobile (not stacking)
+- [x] Adjust column widths for mobile screens
+- [x] Optimize spacing and padding for mobile
+- [x] Ensure category filtering works on mobile
+- [x] Responsive text sizes (sm, md, lg breakpoints)
+- [x] Responsive image sizes and spacing
+
+## Bug Fixes - Product Filtering
+- [x] Fix: Show only category products when category is selected
+- [x] Fix: Don't show all products on page load
+- [x] Fix: Empty state when no category is selected
+
+## Bug Fixes - React Hooks Error
+- [x] Fix: React hooks order error in Home component
+- [x] Fix: Cannot read properties of undefined (reading 'length')
+- [x] Fix: useQuery conditional call breaking hooks rules
+
+## Product Display Layout Changes
+- [x] Show all products by default (not filtered)
+- [x] Change from vertical list to grid layout
+- [x] Mobile: 1-2 products per row
+- [x] Desktop: 3-4 products per row
+- [x] Keep category filtering functionality
+
+## Layout & Styling Improvements
+- [x] Make categories and products columns equal width (50/50)
+- [x] Show only 6 categories with scroll for more
+- [x] Add attractive background color to categories section (yellow gradient)
+- [x] Add light background color to products section (gray-50)
+- [x] Reduce product card sizes to show more items
+- [x] Improve spacing and proportions
+
+## Layout Orientation Change
+- [x] Change from horizontal (left/right) to vertical (top/bottom) layout
+- [x] Categories section at the top with horizontal scroll
+- [x] Products section below with grid layout
+- [x] Maintain 50/50 height split
+
+## Mobile Layout Fixes
+- [x] Fix product container height on mobile (too tall)
+- [x] Show only 6 categories on mobile initially
+- [x] Add scroll indicator for more categories
+- [x] Adjust product grid columns for mobile
+- [x] Responsive spacing and padding adjustments
+
+## Mobile Horizontal Layout
+- [x] Change mobile layout from vertical to horizontal (50/50 split)
+- [x] Keep 6 categories visible on mobile with scroll
+- [x] Adjust spacing for smaller screens (xs, sm, md breakpoints)
+- [x] Maintain same layout on mobile and desktop
+- [x] Responsive text sizes and padding
+
+## Category Display Height Fix
+- [x] Make 6 categories fill full screen height (distributed evenly)
+- [x] Remove "اسحب للأسفل" scroll indicator text
+- [x] Each category takes 1/6 of the screen height
+- [x] Remaining categories appear on scroll
+- [x] Categories centered vertically with responsive sizing
+
+## Mobile Vertical Layout (Responsive)
+- [x] Mobile: Show only categories initially (no products)
+- [x] Mobile: On category click, show products for that category
+- [x] Mobile: Products replace categories view (toggle behavior)
+- [x] Mobile: Add back button to return to categories
+- [x] Desktop: Keep horizontal 50/50 layout (unchanged)
+- [x] Breakpoint: Use md breakpoint for layout switch
+
+## Mobile Banner & Search
+- [x] Add banner image at top of mobile view (medium size)
+- [x] Add search bar below banner
+- [x] Categories display below search
+- [x] Banner and search visible only on mobile
+- [x] Search functionality to filter categories
+
+## Design Refinement & Polish
+- [x] Enhance category images (larger, better quality)
+- [x] Increase banner size on mobile (48 height)
+- [x] Improve typography and spacing (better fonts, margins)
+- [x] Refine color scheme and gradients (yellow theme)
+- [x] Add subtle shadows and effects (hover animations)
+- [x] Improve category card design (rounded corners, better layout)
+- [x] Better product card styling (elegant cards, better spacing)
+- [x] Overall elegance and professionalism (refined UI)
+
+## Desktop Category Display Fix
+- [x] Show all categories on desktop (removed 6-category limit)
+- [x] Remaining categories appear on scroll (not hidden)
+- [x] Better category card organization and spacing
+- [x] Improve category card sizing and layout (h-24 sm:h-28 md:h-32 lg:h-40)
+- [x] Ensure smooth scrolling behavior
+
+## Desktop Banner & Unified Category Design
+- [x] Add banner to desktop (same as mobile)
+- [x] Apply same category design to desktop as mobile
+- [x] Remove separate desktop/mobile category styling
+- [x] Ensure consistent look across all devices
+
+## Desktop Category Limit with Scroll
+- [x] Show only 6 categories initially on desktop
+- [x] Remaining categories appear on scroll (like mobile)
+- [x] Fixed height for category container (max-h-96)
+- [x] Smooth scrolling behavior
+
+## Layout Revision - Mobile & Desktop
+- [x] Mobile: Revert to original layout (categories and products together)
+- [x] Mobile: Maintain container space properly
+- [x] Desktop: Show 6 categories in horizontal row (3 columns, 2 rows)
+- [x] Desktop: Categories scroll vertically as rows
+- [x] Desktop: Proportional sizing for all categories
+
+## Category Card Shape Update
+- [x] Change category cards from square to rectangular (landscape)
+- [x] Display one category per row (full width)
+- [x] Maintain image overlay and text styling
+- [x] Apply to both mobile and desktop
+- [x] Fix ProductDetail page import errors
+
+## Admin Dashboard Implementation
+- [x] Create /admin route for dashboard access
+- [x] Build product management interface (display products)
+- [x] Build category management interface (display categories)
+- [x] Build order management interface (view orders with status)
+- [x] Add admin authentication and role-based access
+- [x] Add dashboard navigation and layout with tabs
+- [ ] Implement product form (add/edit) - requires backend procedures
+- [ ] Implement category form (add/edit) - requires backend procedures
+- [x] Add order status tracking with color-coded badges
+- [x] Add admin link to header navigation (Settings icon)
+
+
+## Product Management Implementation
+- [x] Add backend tRPC procedures for product CRUD (create, read, update, delete)
+- [x] Create AdminProducts page with full product management interface
+- [x] Build product form with all required fields (Arabic/English names, descriptions, price, stock, etc.)
+- [x] Add /admin/products route for direct access
+- [x] Add navigation from admin dashboard to product management page
+- [x] Implement product list with edit/delete buttons
+- [x] Add form validation for required fields
+- [x] Implement success/error notifications
+- [x] Add role-based access control (admin only)
+
+
+## Bug Fixes - Error Handling & HTML Validation
+- [x] Fix nested anchor tag error in ProductCard component
+- [x] Fix nested anchor tags in Header component (Logo, Admin link, Cart button)
+- [x] Fix "Please login" error handling on Home page
+- [x] Add retry: false to public queries to prevent infinite auth loops
+- [x] Remove unused Link imports from components
+
+
+## Category Management Implementation
+- [x] Add backend tRPC procedures for category CRUD (create, read, update, delete)
+- [x] Create AdminCategories page with full category management interface
+- [x] Build category form with all required fields (Arabic/English names, descriptions, image, slug, order)
+- [x] Add /admin/categories route for direct access
+- [x] Add navigation from admin dashboard to category management page
+- [x] Implement category list with edit/delete buttons
+- [x] Add form validation for required fields
+- [x] Implement success/error notifications
+- [x] Add role-based access control (admin only)
+
+
+## Standalone Admin Panel Implementation
+- [x] Create admin login page (/admin-login) with username/password authentication
+- [x] Build comprehensive admin dashboard (/admin-dashboard) with tabbed interface
+- [x] Implement product management (add, edit, delete) in admin dashboard
+- [x] Implement category management (add, edit, delete) in admin dashboard
+- [x] Add admin session management using localStorage
+- [x] Create admin authentication tRPC procedures
+- [x] Add language toggle in admin panel (Arabic/English)
+- [x] Add logout functionality
+- [x] Add admin panel link to header
+- [x] Implement responsive design for mobile and desktop
+- [x] Add form validation and error handling
+- [x] Add success/error notifications
+
+## Cleanup - Remove Unused Admin Pages
+- [x] Delete AdminDashboard.tsx (old page)
+- [x] Delete AdminProducts.tsx (old page)
+- [x] Delete AdminCategories.tsx (old page)
+- [x] Remove old admin routes from App.tsx
+- [x] Remove old admin imports from App.tsx
+- [x] Clean up Header component (remove old admin link)
+- [x] Keep only AdminLogin and AdminDashboardNew pages
+- [x] Keep website pages intact (Home, ProductDetail, Cart)
+
+
+## Enhanced Admin Dashboard - Complete Implementation
+- [x] Add banners table to database schema
+- [x] Create banner CRUD database helpers
+- [x] Add banner management tRPC procedures
+- [x] Create banner management UI in admin dashboard
+- [x] Add image upload functionality (base64 encoding)
+- [x] Display products within categories in admin dashboard
+- [x] Add order management with status updates
+- [x] Implement order status dropdown (pending, confirmed, shipped, delivered, cancelled)
+- [x] Create comprehensive AdminDashboardEnhanced component
+- [x] Add all four tabs: Products, Categories, Banners, Orders
+- [x] Implement full CRUD for products, categories, and banners
+- [x] Add image preview before upload
+- [x] Add form validation and error handling
+- [x] Implement responsive design for mobile and desktop
+- [x] Add bilingual support (Arabic/English) throughout
+
+
+## Bug Fixes - Admin Dashboard Issues
+- [x] Remove AdminDashboardNew.tsx (unnecessary page)
+- [x] Fix category-product relationship in AdminDashboardEnhanced
+- [x] Fix image display for categories and products
+- [x] Persist admin login credentials in localStorage
+- [x] Auto-fill username and password on login page
+- [x] Add "Remember me" functionality
+
+
+## Product Detail Page Connection
+- [x] Review ProductDetail.tsx current implementation
+- [x] Update ProductDetail to fetch product data from database using slug
+- [x] Display real product information (name, price, description, image, stock)
+- [x] Add related products section (shows products from same category)
+- [x] Add add-to-cart functionality with real product data
+- [x] Handle product not found scenarios
+- [x] Display category name instead of category ID
+- [x] Add bilingual support for related products section
+
+
+## Bug Fix - Categories Connection
+- [x] Fixed categories not displaying - set isActive = true for all categories in database
+- [x] Verified categories are now properly fetched and displayed on home page
+
+
+## Bug Fix - Admin Dashboard Routing and Categories
+- [x] Fix routing errors in admin dashboard (added leading slashes to routes)
+- [x] Fix category dropdown not loading in product form (changed to categories.list)
+- [x] Ensure categories are properly fetched in admin panel
+- [x] Test product creation with category selection
+- [x] Test category management in admin dashboard
+
+
+## Bug Fix - Remove Manus OAuth from Admin Dashboard
+- [x] Changed admin dashboard to use public tRPC procedures (products.list, categories.list, banners.list, orders.list)
+- [x] Admin authentication now uses standalone localStorage-based system
+- [x] Verified admin dashboard works without Manus login
+- [x] Banners and orders now accessible without Manus OAuth
+
+
+## Critical Fix - Remove All Manus OAuth from Admin Dashboard
+- [x] Create standalone admin dashboard without any tRPC calls (AdminDashboardStandalone.tsx)
+- [x] Use localStorage for all admin data (products, categories, banners, orders)
+- [x] Remove all tRPC imports and calls from admin dashboard
+- [x] Test dashboard without Manus login appearing
+
+
+## Connect Admin Dashboard to Real Database
+- [x] Created AdminDashboardWithDB using tRPC queries for fetching data
+- [x] Implemented tRPC mutations for creating/updating/deleting products
+- [x] Implemented tRPC mutations for categories
+- [x] Implemented tRPC mutations for banners
+- [x] Implemented tRPC mutations for orders with status updates
+- [x] All CRUD operations connected to real database
+- [x] Data persistence verified across page refreshes
+
+
+## Bug Fix - Manus OAuth Appearing Again
+- [x] Reverted to AdminDashboardStandalone (localStorage-based)
+- [x] Avoided tRPC calls that trigger Manus OAuth
+- [x] Admin dashboard now works without Manus login appearing
+
+
+## Connect Dashboard to Real Database via Public API
+- [x] Created public REST API endpoints for products (GET, POST, PUT, DELETE) in server/api.ts
+- [x] Created public REST API endpoints for categories (GET, POST, PUT, DELETE)
+- [x] Created public REST API endpoints for banners (GET, POST, PUT, DELETE)
+- [x] Created public REST API endpoints for orders (GET, PUT for status update)
+- [x] Created AdminDashboardAPI.tsx using fetch() instead of localStorage
+- [x] Registered API routes at /api/admin in server/_core/index.ts
+- [x] All CRUD operations working with real database
+- [x] No Manus OAuth interference - pure REST API communication
+
+
+## Enhanced Admin Dashboard - Complete Management System
+- [x] Add image upload from device for products (file input, preview, upload to server)
+- [x] Add image upload from device for categories (file input, preview, upload to server)
+- [x] Implement search functionality for products (by name, price, category)
+- [x] Implement search functionality for categories (by name)
+- [x] Enhance product management form (better layout, validation, image preview)
+- [x] Enhance category management form (better layout, validation, image preview)
+- [x] Create detailed orders page with order information display
+- [x] Add thermal printer (80mm) receipt printing for orders
+- [x] Add print preview before printing
+- [x] Add order filtering and search
+- [x] Improve overall UI/UX of admin dashboard (AdminDashboardPro.tsx)
+- [x] Add loading states and error handling for image uploads
+
+
+## Edit Functionality - Products and Categories
+- [x] PUT endpoint for editing products in server/api.ts (already exists)
+- [x] PUT endpoint for editing categories in server/api.ts (already exists)
+- [x] Implement edit form modal/panel in AdminDashboardPro for products
+- [x] Implement edit form modal/panel in AdminDashboardPro for categories
+- [x] Load existing data into edit forms
+- [x] Handle image updates during edit
+- [x] Test product edit functionality
+- [x] Test category edit functionality
+
+
+## Barcode and Discount Features
+- [ ] Add barcode field to products table in database schema
+- [ ] Add discount field to products table in database schema
+- [ ] Update API endpoints to handle barcode and discount
+- [ ] Add barcode input field in admin dashboard product form
+- [ ] Add discount input field in admin dashboard product form
+- [ ] Generate/display barcode in product detail page (internal only)
+- [ ] Display discount badge on product cards in home page
+- [ ] Update ProductCard component to show discount
+- [ ] Update ProductDetail component to show barcode
+
+
+## Price Breakdown & Receipt Printing
+- [x] Add price per item display in cart (سعر الحبة / Price per item)
+- [x] Add quantity display in cart (الكمية / Quantity)
+- [x] Add total per item in cart (الإجمالي / Total)
+- [x] Create Receipt page with bilingual format (Arabic/English)
+- [x] Add print button to Receipt page
+- [x] Format receipt with alternating Arabic/English lines
+- [x] Add customer information section to receipt
+- [x] Add order items table to receipt (bilingual)
+- [x] Add totals section with subtotal, tax, and total
+- [x] Add print styling for receipt page
+- [x] Redirect to receipt page after successful checkout
+
+
+## Admin Dashboard Enhancements
+- [x] Add real-time notifications for new orders
+- [x] Add bell icon with unread count badge
+- [x] Add notification sound and toast alerts
+- [x] Implement advanced search (order ID, customer name, phone)
+- [x] Add date range filtering (from/to dates)
+- [x] Display order statistics (total, pending, confirmed)
+- [x] Show customer phone number in order list
+- [x] Add clear filters button
+- [x] Highlight new orders with notification animation
+- [x] Auto-hide notification after 5 seconds
+
+
+## Order Management Tab Consolidation
+- [x] Merge duplicate "orders" and "ordersManagement" tabs into single unified tab
+- [x] Remove simple orders display tab from admin dashboard
+- [x] Keep comprehensive ordersManagement tab with all advanced features
+- [x] Verify all order management functionality works in unified tab
+- [x] Test search, filtering, status updates in merged interface
+
+
+## Enhanced Order Management Interface
+- [x] Create detailed order view with all customer and product information
+- [x] Add order editing functionality (customer name, phone, address, items)
+- [x] Implement order preview before printing
+- [x] Add dual printing options: Thermal 80mm and A4 paper formats
+- [x] Create thermal printer receipt format (80mm width)
+- [x] Create A4 receipt format with professional layout
+- [x] Add print styling for both formats
+- [x] Implement print preview modal with format selection
+- [x] Add order status update with visual feedback
+- [x] Add order deletion with confirmation
+- [x] Implement data validation for edited orders
+- [x] Add success/error notifications for order updates
+
+
+## Bug Fix - Category Image Update Issue
+- [x] Fix category image not saving when updating in admin dashboard
+- [x] Verify image upload handler in category edit form
+- [x] Check API endpoint for category image update
+- [x] Test category image update with new image file
+- [x] Ensure image is properly sent to backend
+
+## Image Upload System Implementation
+- [x] Install multer for file upload handling
+- [x] Create /api/upload-image endpoint with multer middleware
+- [x] Configure disk storage for images in /webdev-static-assets/images/
+- [x] Create subdirectories for products, categories, and banners
+- [x] Implement file validation (image types only)
+- [x] Implement file size limit (5MB)
+- [x] Generate unique filenames to prevent conflicts
+- [x] Return proper URLs for uploaded images
+- [x] Fix CategoryEditModal display issue (modal not showing)
+- [x] Integrate ImageUploader with CategoryEditModal
+- [x] Create integration tests for upload functionality
+- [x] Verify all components work together
+
+
+## Centralized Image Management System
+
+- [x] Create `/webdev-static-assets/images/` folder structure (products, categories, banners)
+- [x] Create centralized ImageUploader component for all image uploads
+- [x] Add API endpoint `/api/upload-image` for handling image uploads
+- [x] Update CategoryEditModal to use ImageUploader component
+- [ ] Update product upload component to use ImageUploader
+- [ ] Update banner upload component to use ImageUploader
+- [ ] Migrate all existing product images to centralized folder
+- [ ] Migrate all existing category images to centralized folder
+- [ ] Migrate all existing banner images to centralized folder
+- [ ] Test all image uploads and displays
+- [ ] Verify all components work with centralized images
+
+
+## Admin Dashboard Full Restoration
+- [x] Restore AdminDashboardAPI to complete version with all 6 tabs
+- [x] Restore معرض الصور (Image Gallery) tab
+- [x] Restore إدارة الطلبات (Orders Management) tab
+- [x] Restore البانرات (Banners Management) tab
+- [x] Restore BannerManagement component
+- [x] Restore ImageManagement component
+- [x] Restore OrdersManagement component
+- [x] Verify all functionality is working
+- [x] Restart dev server to apply changes
+
+
+## Version Control & Releases
+
+### v1 - Admin Dashboard Complete Restoration
+- [x] Restored all 6 admin dashboard tabs
+- [x] Restored Products management with image upload
+- [x] Restored Categories management with image upload
+- [x] Restored Orders management (basic and advanced)
+- [x] Restored Banners management with image upload
+- [x] Restored Image Gallery with upload and cleanup
+- [x] Created git tag v1 on GitHub
+- [x] All features fully functional and tested
+
+### v2 - Coming Next
+- [ ] Fix modal sizing and scrolling
+- [ ] Add image thumbnails in management lists
+- [ ] Implement bulk operations for orders
+- [ ] Performance optimizations
+
+### Release Notes
+- **v1**: Complete admin dashboard with all features restored. Full CRUD operations for products, categories, and banners. Advanced order management with search and filtering. Complete image gallery with upload and cleanup functionality.
+
+
+## v2 - Bug Fixes & Improvements
+
+### Issue 1: Auto-scroll to Products
+- [x] Add auto-scroll functionality when category is selected on home page
+- [x] Scroll to products section smoothly when user clicks category in bottom of page
+- [x] Ensure products are visible without manual scrolling
+- [x] Fixed: Scroll now happens immediately before state update for instant effectction
+
+### Issue 2: Consolidate Orders Management
+- [x] Merge "Orders" and "Orders Management" tabs into single unified tab
+- [x] Keep all advanced features from Orders Management (search, filter, print)
+- [x] Add filtering by status (pending, confirmed, shipped, delivered, cancelled)
+- [x] Add filtering by customer name
+- [x] Add filtering by date range
+- [x] Add filtering by time
+- [x] Add delete functionality with confirmation
+- [x] Add edit functionality for order details
+- [x] Maintain search functionality across all filters
+
+### Issue 3: Link Image Gallery to Products/Categories/Banners
+- [x] Connect image gallery to products management
+- [x] Connect image gallery to categories management
+- [x] Connect image gallery to banners management (ImageManagement already handles this)
+- [x] Display uploaded images in respective management sections
+- [x] Allow selecting images from gallery when creating/editing products
+- [x] Allow selecting images from gallery when creating/editing categories
+- [x] Allow selecting images from gallery when creating/editing banners
+- [x] Show image previews in management lists
+
+
+## v2.2 - Split Scroll Layout Fix
+
+### Issue: Auto-scroll not working properly
+- [x] Implement split-scroll layout on home page
+- [x] Left side (Categories) has independent scroll
+- [x] Right side (Products) has independent scroll
+- [x] Clicking category on left doesn't affect right side scroll
+- [x] Products always visible at top of right panel when selected
+- [x] Use CSS Grid or Flexbox with overflow-y-auto for each section
+- [x] Test on mobile and desktop views
+- [x] Added useRef to products container
+- [x] Scroll to top when category is selected
+
+
+## v2.5 - Mobile View Improvements
+
+### Issue 1: Mobile scroll should skip banner
+- [x] When category is selected on mobile, scroll to products section (not banner)
+- [x] Skip the banner and search bar in mobile view scroll
+- [x] Show first product immediately to user
+
+### Issue 2: Mobile product grid layout
+- [x] Change mobile product grid from 1 column to 2 columns
+- [x] Display 2 products side by side on mobile
+- [x] Reduce product card size to fit 2 columns
+- [x] Maintain proper spacing and padding
+
+
+## v2.6 - Mobile UX Enhancements
+
+### Issue 1: Scroll position should start at product image top
+- [x] Fix scroll to start at top of product image (not middle)
+- [x] Ensure first product image is fully visible when category is selected
+- [x] Adjust scroll position to show full product card from top
+
+### Issue 2: Add category navigation buttons
+- [x] Add "Previous Category" button on right side of products header
+- [x] Add "Next Category" button on left side of products header
+- [x] Buttons should navigate to previous/next category in the list
+- [x] Show category name on button hover
+- [x] Disable button if at first/last category
+- [x] Smooth transition when switching categories
